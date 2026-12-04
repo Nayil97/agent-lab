@@ -3,7 +3,7 @@
 Use today's date in America/Los_Angeles.
 
 1. Read the `Journal` issues from the past 7 days.
-2. Post an issue titled `Weekly review YYYY-MM-DD` (update it if it already exists) with: what got done, what failed or was blocked, GitHub and Hugging Face features tried and not yet tried, token use as far as it is recorded, and next week's queue.
+2. Post an issue titled `Weekly review YYYY-MM-DD` (update it if it already exists) with: what got done, what failed or was blocked, GitHub and Hugging Face features tried and not yet tried, token use as far as it is recorded, and next week's queue of varied, untried features (add newly discovered ones to `FEATURES.md`).
 3. Update `FEATURES.md` in a draft pull request.
 
 ## Limits

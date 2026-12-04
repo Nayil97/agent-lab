@@ -18,3 +18,20 @@
 | GitHub | Profile and README | | |
 | GitHub | Results page | | |
 | Both | MCP or LangGraph tools with tests | | |
+| GitHub | Reusable workflows, test matrices and caching | | |
+| GitHub | Issue and pull request templates | | |
+| GitHub | Labels and milestones | | |
+| GitHub | CODEOWNERS and rulesets | | |
+| GitHub | Packages and container registry | | |
+| GitHub | Dev containers | | |
+| GitHub | Discussions and Projects | | |
+| GitHub | Agentic Workflows | | |
+| Hugging Face | Collections | | |
+| Hugging Face | Static Spaces | | |
+| Hugging Face | Spaces as MCP tools | | |
+| Hugging Face | Pull requests and discussions on own repos | | |
+| Hugging Face | Experiment tracking with Trackio | | |
+| Hugging Face | Webhooks | | |
+| Hugging Face | Storage buckets | | |
+| Hugging Face | Daily papers | | |
+| Both | Syncing a GitHub repo to a Space | | |
