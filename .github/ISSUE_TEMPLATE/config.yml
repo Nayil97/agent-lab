@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Daily journal
+    url: https://github.com/Nayil97/agent-lab/issues?q=is%3Aissue+Journal
+    about: Read the daily agent journals
