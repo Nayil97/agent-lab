@@ -1,0 +1,18 @@
+{
+  "name": "agent-lab",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "postCreateCommand": "pip install --upgrade pip && pip install pytest langgraph gradio 'huggingface_hub[cli]' trackio",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "GitHub.vscode-pull-request-github"],
+      "settings": { "python.testing.pytestEnabled": true }
+    },
+    "codespaces": {
+      "repositories": { "Nayil97/agent-lab": { "permissions": { "contents": "write", "pull_requests": "write", "issues": "write" } } }
+    }
+  },
+  "hostRequirements": { "cpus": 2 }
+}
