@@ -1,0 +1,19 @@
+name: sync checklist Space
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["spaces/checklist-mcp/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    uses: ./.github/workflows/sync-space-reusable.yml
+    with:
+      space-id: Nayil97/agent-lab-checklist-mcp
+      folder: spaces/checklist-mcp
+    secrets:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
