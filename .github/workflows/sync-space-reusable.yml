@@ -1,0 +1,48 @@
+name: sync-space (reusable)
+
+# Reusable workflow: push a folder of this repo to a Hugging Face Space.
+# Call it from another workflow with `uses: ./.github/workflows/sync-space-reusable.yml`.
+on:
+  workflow_call:
+    inputs:
+      space-id:
+        description: "Target Space, e.g. owner/name (must already exist)"
+        required: true
+        type: string
+      folder:
+        description: "Folder in this repo to upload"
+        required: true
+        type: string
+    secrets:
+      HF_TOKEN:
+        description: "Hugging Face token with write access to the Space"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "huggingface_hub>=0.30"
+      - name: Upload folder to the Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          SPACE_ID: ${{ inputs.space-id }}
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          HfApi().upload_folder(
+              repo_id=os.environ["SPACE_ID"],
+              repo_type="space",
+              folder_path=os.environ["FOLDER"],
+              commit_message=f"Sync from GitHub {os.environ.get('GITHUB_SHA','')[:7]}",
+          )
+          PY
