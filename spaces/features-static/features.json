@@ -1,0 +1,5 @@
+[
+  {"platform":"Hugging Face","feature":"Static Spaces","tried":"2026-12-27"},
+  {"platform":"Hugging Face","feature":"Storage buckets","tried":"2026-12-19"},
+  {"platform":"GitHub","feature":"Agentic Workflows","tried":"2026-12-26"}
+]

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Agent Lab checklist</title>
+<body><h1>Agent Lab feature checklist</h1><table id="t" border="1" cellpadding="6"></table>
+<script>
+fetch("features.json").then(r=>r.json()).then(rows=>{
+  const t=document.getElementById("t");
+  for(const r of rows){const tr=t.insertRow();
+    for(const k of ["platform","feature","tried"]) tr.insertCell().textContent=r[k];}
+});
+</script></body></html>
