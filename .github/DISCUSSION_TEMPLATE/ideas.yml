@@ -1,0 +1,30 @@
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an idea for a GitHub or Hugging Face feature to try in agent-lab.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - GitHub
+        - Hugging Face
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should be tried, and why?
+    validations:
+      required: true
+  - type: checkboxes
+    id: free
+    attributes:
+      label: Constraints
+      options:
+        - label: It costs no money and needs no training or GPUs.
+          required: true
